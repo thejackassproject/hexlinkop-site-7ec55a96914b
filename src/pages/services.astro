@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Cd5c9f from '../components/blocks/Cd5c9f.tsx';
+import Sc744e from '../components/blocks/Sc744e.tsx';
+import B51f0 from '../components/blocks/B51f0.tsx';
+import O9439a from '../components/blocks/O9439a.tsx';
+import Eff7c from '../components/blocks/Eff7c.tsx';
+import Xc1aa5 from '../components/blocks/Xc1aa5.tsx';
+import G776da from '../components/blocks/G776da.tsx';
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bestvpnservices.net/#website",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services",
+      "description": "A site that sells vpn services by comparing the top best vpn services.",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bestvpnservices.net/#organization",
+      "name": "Best VPN Services",
+      "url": "https://bestvpnservices.net",
+      "description": "A site that sells vpn services by comparing the top best vpn services."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bestvpnservices.net/services#webpage",
+      "url": "https://bestvpnservices.net/services",
+      "name": "VPN Services | Best VPN Services - Secure & Fast",
+      "description": "Explore our range of premium VPN services at Best VPN Services. Enjoy fast, secure connections with top VPN providers for ultimate privacy and protection.",
+      "isPartOf": {
+        "@id": "https://bestvpnservices.net/#website"
+      },
+      "about": {
+        "@id": "https://bestvpnservices.net/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bestvpnservices.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://bestvpnservices.net/services"
+        }
+      ]
+    }
+  ]
+};
+
+---
+
+<Layout
+  
+  title="VPN Services | Best VPN Services - Secure & Fast"
+  description="Explore our range of premium VPN services at Best VPN Services. Enjoy fast, secure connections with top VPN providers for ultimate privacy and protection."
+  keywords={["VPN services", "secure VPN", "fast VPN providers", "VPN for privacy", "VPN deals"]}
+  ogTitle="Best VPN Services - Fast & Secure VPN Options"
+  ogDescription="Choose from the best VPN services for seamless online protection. Fast speeds, unlimited bandwidth, and top-tier security features await."
+  ogImage="https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/f563f0ce-7486-4aa3-4609-4a99e36da100/public"
+  canonical="https://bestvpnservices.net/services"
+  schema={schemaData}
+>
+  <Sc744e client:load currentPath="/services" activeLinkStyle="bold" transition:persist="nav" />
+  <Cd5c9f client:load adId="ac7e0d09-d372-4a51-ae37-8165a9cebf9a" placement="header" />
+  <B51f0 client:load />
+  <O9439a client:load />
+  <Eff7c client:load />
+  <Xc1aa5 client:load />
+  <Cd5c9f client:load adId="8cbedd05-a13d-4bfa-b10a-76c7a9c76de3" placement="footer" />
+  <G776da client:load transition:persist="footer" />
+</Layout>

@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Cd5c9f from '../components/blocks/Cd5c9f.tsx';
+import Sc744e from '../components/blocks/Sc744e.tsx';
+import E11d3 from '../components/blocks/E11d3.tsx';
+import Ta5d8c8 from '../components/blocks/Ta5d8c8.tsx';
+import G776da from '../components/blocks/G776da.tsx';
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bestvpnservices.net/#website",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services",
+      "description": "A site that sells vpn services by comparing the top best vpn services.",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bestvpnservices.net/#organization",
+      "name": "Best VPN Services",
+      "url": "https://bestvpnservices.net",
+      "description": "A site that sells vpn services by comparing the top best vpn services."
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://bestvpnservices.net/contact#webpage",
+      "url": "https://bestvpnservices.net/contact",
+      "name": "Contact Best VPN Services - Get in Touch",
+      "description": "Reach out to Best VPN Services for support, inquiries, or VPN recommendations. Contact us via email, phone, or live chat for expert advice on VPNs.",
+      "isPartOf": {
+        "@id": "https://bestvpnservices.net/#website"
+      },
+      "about": {
+        "@id": "https://bestvpnservices.net/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bestvpnservices.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://bestvpnservices.net/contact"
+        }
+      ]
+    }
+  ]
+};
+
+---
+
+<Layout
+  
+  title="Contact Best VPN Services - Get in Touch"
+  description="Reach out to Best VPN Services for support, inquiries, or VPN recommendations. Contact us via email, phone, or live chat for expert advice on VPNs."
+  keywords={["contact VPN services", "VPN support", "VPN inquiries", "best VPN contact", "VPN experts"]}
+  ogTitle="Get in Touch with Best VPN Services"
+  ogDescription="Have questions about VPNs? Contact our experts at Best VPN Services for personalized recommendations and support."
+  ogImage="https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/04a51482-2416-4335-38fe-b41e8d7e5600/public"
+  canonical="https://bestvpnservices.net/contact"
+  schema={schemaData}
+>
+  <Sc744e client:load currentPath="/contact" activeLinkStyle="bold" transition:persist="nav" />
+  <Cd5c9f client:load adId="ac7e0d09-d372-4a51-ae37-8165a9cebf9a" placement="header" />
+  <E11d3 client:load />
+  <Ta5d8c8 client:load />
+  <Cd5c9f client:load adId="8cbedd05-a13d-4bfa-b10a-76c7a9c76de3" placement="footer" />
+  <G776da client:load transition:persist="footer" />
+</Layout>

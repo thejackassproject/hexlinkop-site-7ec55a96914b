@@ -1,0 +1,64 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Cd5c9f from '../components/blocks/Cd5c9f.tsx';
+import Sc744e from '../components/blocks/Sc744e.tsx';
+import Y24daf from '../components/blocks/Y24daf.tsx';
+import Fb118 from '../components/blocks/Fb118.tsx';
+import Fba685 from '../components/blocks/Fba685.tsx';
+import G776da from '../components/blocks/G776da.tsx';
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bestvpnservices.net/#website",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services",
+      "description": "A site that sells vpn services by comparing the top best vpn services.",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bestvpnservices.net/#organization",
+      "name": "Best VPN Services",
+      "url": "https://bestvpnservices.net",
+      "description": "A site that sells vpn services by comparing the top best vpn services."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bestvpnservices.net#webpage",
+      "url": "https://bestvpnservices.net",
+      "name": "Best VPN Services - Top VPN Comparisons & Deals",
+      "description": "Discover the best VPN services with expert comparisons, reviews, and exclusive deals. Protect your privacy online with top-rated VPNs for secure browsing.",
+      "isPartOf": {
+        "@id": "https://bestvpnservices.net/#website"
+      },
+      "about": {
+        "@id": "https://bestvpnservices.net/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+};
+
+---
+
+<Layout
+  
+  title="Best VPN Services - Top VPN Comparisons & Deals"
+  description="Discover the best VPN services with expert comparisons, reviews, and exclusive deals. Protect your privacy online with top-rated VPNs for secure browsing."
+  keywords={["best VPN services", "VPN comparisons", "top VPN reviews", "secure VPN deals", "online privacy"]}
+  ogTitle="Best VPN Services - Secure Your Online Privacy"
+  ogDescription="Find the ultimate VPN for privacy, speed, and security. Compare top VPN services and get the best deals to stay safe online."
+  ogImage="https://imagedelivery.net/W0Tyu0H3jD0178dqoxnJSA/220d928d-107c-4a8c-ae43-f823d70da700/public"
+  canonical="https://bestvpnservices.net/"
+  schema={schemaData}
+>
+  <Sc744e client:load currentPath="/" activeLinkStyle="bold" transition:persist="nav" />
+  <Cd5c9f client:load adId="ac7e0d09-d372-4a51-ae37-8165a9cebf9a" placement="header" />
+  <Y24daf client:load />
+  <Fb118 client:load />
+  <Fba685 client:load />
+  <Cd5c9f client:load adId="8cbedd05-a13d-4bfa-b10a-76c7a9c76de3" placement="footer" />
+  <G776da client:load transition:persist="footer" />
+</Layout>
